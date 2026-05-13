@@ -1,0 +1,1334 @@
+@charset "utf-8";
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+    background-color:rgb(231, 231, 231);
+}
+
+header{
+    width: 100%;
+    height: 60px;
+    background-color: black;
+    position: relative;
+}
+
+.logo{
+    margin-left: 15%;
+    position: absolute;
+    display: inline-block;
+    width: 170px;
+    height: 60px;
+    background-image: url("img/шапка.png");
+    background-size: cover;
+}
+
+.about{
+    color: white;
+    font-size: 22px;
+    font-family: "Outfit", sans-serif;
+    font-weight: 500;
+    display: inline-block;
+    position: absolute;
+    margin-left: 38%;
+    margin-top: 15px;
+}
+
+.services{
+    color: white;
+    font-size: 22px;
+    font-family: "Outfit", sans-serif;
+    font-weight: 500;
+    margin-left: 47%;
+    position: absolute;
+    margin-top: 15px;
+}
+
+.rates{
+    color: white;
+    font-size: 22px;
+    font-family: "Outfit", sans-serif;
+    font-weight: 500;
+    margin-left: 53%;
+    position: absolute;
+    margin-top: 15px;
+}
+
+.number{
+    position: absolute;
+    color: white;
+    font-size: 25px;
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+    margin-left: 75%;
+    margin-top: 12px;
+}
+
+a.menu_links:link {
+    color: white; 
+    text-decoration: none;
+}
+a.menu_links:visited {
+    color: white;
+    text-decoration: none;
+}
+a.menu_links:hover {
+    color: white; 
+    text-decoration: none;
+    font-size: 23px;
+}
+a.menu_links:active {
+    color: white; 
+    text-decoration: none;
+}
+
+.world{
+    height: 100vh;
+    width: 100%;
+    background-image: url("img/небо.png");
+    background-size: cover;
+    position: relative;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.highway{
+    height: 500px;
+    width: 1000%;
+    display: block;
+    background-image: url("img/дорога.png");
+    background-size: contain;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 250px;
+    z-index: 1;
+    background-repeat: repeat-x;
+    animation: highway 15s linear infinite;
+}
+
+@keyframes highway{
+    100%{
+        transform: translateX(-3400px);
+    }
+}
+
+.city{
+    height: 300px;
+    width: 1000%;
+    background-image: url("img/город.png");
+    background-size: contain;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 750px;
+    display: block;
+    z-index: 1;
+    background-repeat: repeat-x;
+    animation: city 20s linear infinite;
+}
+
+@keyframes city{
+    100%{
+        transform: translateX(-1400px);
+    }
+}
+
+.car{
+    width: 1000px;
+    position: absolute;
+    left: 50%;
+    bottom: 430px;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.car img{
+    width: 100%;
+    animation: car 1s linear infinite;
+}
+
+@keyframes car{
+    100%{
+        transform: translateY(-1px);
+    }
+    50%{
+        transform: translateY(1px);
+    }
+    0%{
+        transform: translateY(-1px);
+    }
+}
+
+.wheel{
+    left: 50%;
+    position: absolute;
+    bottom: 0;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.wheel img{
+    width: 115px;
+    height: 115px;
+    animation: wheel 1s linear infinite;
+}
+
+.back-wheel{
+    left: -235px;
+    position: absolute;
+    bottom: 392px;
+}
+.front-wheel{
+    left: 333px;
+    position: absolute;
+    bottom: 395px;
+}
+
+@keyframes wheel{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.advantages{
+    width: 100%;
+    height: 300px;
+    background-color:rgb(225, 225, 225);
+    position: absolute;
+    z-index: 2;
+    bottom: 0px;
+}
+
+.card1{
+    width: 450px;
+    height: 270px;
+    background-color: white;
+    display: inline-block;
+    position: absolute;
+    z-index: 3;
+    bottom: 90px;
+    left: 17%;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    vertical-align: middle;
+    font-family: "Outfit", sans-serif;
+    font-weight: 500;
+    font-size: 25px;
+}
+
+.card2{
+    width: 450px;
+    height: 270px;
+    background-color: white;
+    display: inline-block;
+    position: absolute;
+    z-index: 3;
+    bottom: 90px;
+    left: 40%;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+    font-weight: 500;
+    font-size: 25px;
+}
+
+.card3{
+    width: 450px;
+    height: 270px;
+    background-color: white;
+    display: inline-block;
+    position: absolute;
+    z-index: 3;
+    bottom: 90px;
+    left: 63%;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+    font-weight: 500;
+    font-size: 25px;
+}
+
+p.cr{
+    margin-top: 50px;
+}
+
+p.cr1{
+    margin-top: 50px;
+    font-size: 70px;
+    text-align: center;
+    font-weight: 700;
+}
+
+p.cr2{
+    margin-top: 5px;
+    font-size: 70px;
+    text-align: center;
+    font-weight: 700;
+}
+
+p.cr3{
+    margin-top: 65px;
+    font-size: 70px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.title{
+    font-size: 28px;
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+    color: white;
+    background-color: black;
+    width: 100%;
+    height: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.us{
+    position: relative;
+    width: 100%;
+    height: 1000px;
+}
+
+.about_us{
+    width: 60%;
+    height: 600px;
+    background-color:rgb(220, 220, 220);
+    display: inline-block;
+    margin-left: 25%;
+    margin-top: 150px;
+}
+
+.car_about{
+    display: inline-block;
+    left: 3%;
+    width: 45%;
+    height: 750px;
+    background-size: cover;
+    position: absolute;
+    background-image: url("img/газель_бф_с_тенью.png") ;
+    top: 80px;
+    z-index: 1;
+}
+
+p.about_title{
+    margin-left: 62%;
+    margin-top: 120px;
+    font-size: 28px;
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+}
+
+p.about_text{
+    margin-left: 43%;
+    margin-right: 10%;
+    margin-top: 80px;
+    font-size: 22px;
+    font-family: "Outfit", sans-serif;
+    font-weight: 500;
+}
+
+.serv{
+    width: 100%;
+    height: 550px;
+    position: relative;
+}
+
+p.serv{
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    font-family: "Outfit", sans-serif;
+    position: absolute;
+    margin-top: 20px;
+}
+
+.usl{
+    width: 100%;
+    margin-top: 120px;
+    position: absolute;
+    height: 450px;
+}
+.gruzper{
+    position: absolute;
+    display: inline-block;
+    width: 350px;
+    height: 300px;
+    background-image: url("img/иконка_гп.png");
+    background-size: cover;
+    margin-left: 15%;
+    box-shadow: 0px 5px 7px 0px rgba(0, 0, 0, 0.2);
+}
+.permebel{
+    position: absolute;
+    display: inline-block;
+    width: 350px;
+    height: 300px;
+    background-image: url("img/иконка_пм.png");
+    background-size: cover;
+    margin-left: 33%;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.2);
+}
+.pereezd{
+    position: absolute;
+    display: inline-block;
+    width: 350px;
+    height: 300px;
+    background-image: url("img/иконка_п.png");
+    background-size: cover;
+    margin-left: 51%;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.2);
+}
+
+.gruzch{
+    position: absolute;
+    display: inline-block;
+    width: 350px;
+    height: 300px;
+    background-image: url("img/иконка_г.png");
+    background-size: cover;
+    margin-left: 69%;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.2);
+}
+
+.gruzper1{
+    position: absolute;
+    display: inline-block;
+    width: 350px;
+    height: 70px;
+    background-color: white;
+    margin-left: 15%;
+    margin-top: 350px;
+    box-shadow: 0px 5px 7px 0px rgba(0, 0, 0, 0.2);
+}
+.permebel1{
+    position: absolute;
+    display: inline-block;
+    width: 350px;
+    height: 70px;
+    background-color: white;
+    margin-left: 33%;
+    margin-top: 350px;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.2);
+}
+.pereezd1{
+    position: absolute;
+    display: inline-block;
+    width: 350px;
+    height: 70px;
+    background-color: white;
+    margin-left: 51%;
+    margin-top: 350px;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.2);
+}
+
+.gruzch1{
+    position: absolute;
+    display: inline-block;
+    width: 350px;
+    height: 70px;
+    background-color: white;
+    margin-left: 69%;
+    margin-top: 350px;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.2);
+}
+
+.gruzper_title{
+    font-size: 22px;
+    font-weight: 600;
+    font-family: "Outfit", sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    color: black;
+}
+
+#zatemnenie{
+  background: rgba(219, 218, 218, 0.9);
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  display: none;
+  z-index: 10;
+}
+
+#okno {
+        width: 50%;
+        height: 550px;
+        padding: 15px;
+        border: 3px solid #ffffff;
+        border-radius: 10px;
+        color: #ffffff;
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        margin: auto;
+        background-color: white;
+        box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.2);
+      }
+
+    .okno_title{
+        font-size: 28px;
+        text-align: center;
+        font-family: "Outfit", sans-serif;
+        font-weight: 600;
+        color: rgb(0, 0, 0);
+        margin-top: 50px;
+    }
+
+    .okno_text{
+        margin-left: 20%;
+        margin-right: 20%;
+        font-size: 22px;
+        text-align: center;
+        font-family: "Outfit", sans-serif;
+        font-weight: 500;
+        color: rgb(0, 0, 0);
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    li{
+        margin-left: 25%;
+        margin-right: 25%;
+        font-size: 22px;
+        font-family: "Outfit", sans-serif;
+        font-weight: 600;
+        color: rgb(0, 0, 0);
+        margin-top: 10px;
+    }
+
+    .okno_btn{
+        width: 400px;
+        height: 70px;
+        border-radius: 50px;
+        background-color: black;
+        margin-top: 75px;
+        margin-left: 32%;
+        position: relative;
+        padding-top: 15px;
+        padding-bottom: 10px;
+    }
+
+    .okno_btn:hover {
+        width: 450px;
+        margin-left: 30%;
+    }
+
+    .okno_btn:visited {
+        width: 400px;
+        margin-left: 32%;
+    }
+
+    .okno_btn_icon{
+        width: 50px;
+        height: 50px;
+        margin-top: 7px;
+        margin-left: 310px;
+    }
+
+    .okno_number{
+        color: white;
+        font-size: 22px;
+        font-weight: 600;
+        font-family: "Outfit", sans-serif;
+        display: inline-block;
+        position: absolute;
+        width: 80%;
+        margin-left: 3%;
+        text-align: center;
+    }
+
+    a.okno_number:link {
+    color: white; 
+    text-decoration: none;
+    }
+    a.okno_number:visited {
+        color: white;
+        text-decoration: none;
+    }
+    a.okno_number:hover {
+        color: white; 
+        text-decoration: none;
+    }
+    a.okno_number:active {
+        color: white; 
+        text-decoration: none;
+        
+    }
+
+#zatemnenie:target {display: block;}
+a.close {
+    width: 50px;
+    height: 50px;
+    margin-left: 90%;
+    margin-top: 30px;
+    position: absolute;
+    background-image: url("img/крест.png");
+    background-size: cover;
+}
+
+
+#zatemnenie1{
+  background: rgba(219, 218, 218, 0.9);
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  display: none;
+  z-index: 10;
+}
+
+#okno1{
+        width: 50%;
+        height: 550px;
+        padding: 15px;
+        border: 3px solid #ffffff;
+        border-radius: 10px;
+        color: #ffffff;
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        margin: auto;
+        background-color: white;
+        box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.2);
+      }
+
+    .okno_title1{
+        font-size: 28px;
+        text-align: center;
+        font-family: "Outfit", sans-serif;
+        font-weight: 600;
+        color: rgb(0, 0, 0);
+        margin-top: 50px;
+    }
+
+    .okno_text1{
+        margin-left: 20%;
+        margin-right: 20%;
+        font-size: 22px;
+        text-align: center;
+        font-family: "Outfit", sans-serif;
+        font-weight: 500;
+        color: rgb(0, 0, 0);
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    #zatemnenie1:target {display: block;}
+
+
+#zatemnenie2{
+  background: rgba(219, 218, 218, 0.9);
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  display: none;
+  z-index: 10;
+}
+
+#okno2{
+        width: 50%;
+        height: 550px;
+        padding: 15px;
+        border: 3px solid #ffffff;
+        border-radius: 10px;
+        color: #ffffff;
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        margin: auto;
+        background-color: white;
+        box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.2);
+      }
+
+    .okno_title2{
+        font-size: 28px;
+        text-align: center;
+        font-family: "Outfit", sans-serif;
+        font-weight: 600;
+        color: rgb(0, 0, 0);
+        margin-top: 50px;
+    }
+
+    .okno_text2{
+        margin-left: 20%;
+        margin-right: 20%;
+        font-size: 22px;
+        text-align: center;
+        font-family: "Outfit", sans-serif;
+        font-weight: 500;
+        color: rgb(0, 0, 0);
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    #zatemnenie2:target {display: block;}
+
+
+#zatemnenie3{
+  background: rgba(219, 218, 218, 0.9);
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  display: none;
+  z-index: 10;
+}
+
+#okno3{
+        width: 50%;
+        height: 550px;
+        padding: 15px;
+        border: 3px solid #ffffff;
+        border-radius: 10px;
+        color: #ffffff;
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        margin: auto;
+        background-color: white;
+        box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.2);
+      }
+
+    .okno_title3{
+        font-size: 28px;
+        text-align: center;
+        font-family: "Outfit", sans-serif;
+        font-weight: 600;
+        color: rgb(0, 0, 0);
+        margin-top: 50px;
+    }
+
+    .okno_text3{
+        margin-left: 20%;
+        margin-right: 20%;
+        font-size: 22px;
+        text-align: center;
+        font-family: "Outfit", sans-serif;
+        font-weight: 500;
+        color: rgb(0, 0, 0);
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    #zatemnenie3:target {display: block;}
+
+.tarif{
+    position: relative;
+    background-color: rgb(225, 225, 225);
+    width: 100%;
+    height: 1000px;
+    margin-top: 100px;
+}
+
+.tarif_title{
+    position: absolute;
+    font-size: 28px;
+    font-weight: 600;
+    font-family: "Outfit", sans-serif;
+    text-align: center;
+    margin-top: 125px;
+    color: black;
+    width: 100%;
+}
+
+table{
+    position: absolute;
+    width: 60%;
+    height: 500px;
+    margin-top: 250px;
+    margin-left: 20%;
+    border: 0px;
+}
+
+tr{
+    border: 0px;
+    text-align: center;
+}
+
+td{
+    border: 0px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 500;
+    font-family: "Outfit", sans-serif;
+}
+
+td.wh{
+    color: white;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 500;
+    font-family: "Outfit", sans-serif;
+    border: 0px;
+}
+
+.info{
+    position: absolute;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 500;
+    font-family: "Outfit", sans-serif;
+    margin-top: 850px;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+.withus{
+    width: 100%;
+    height: 600px;
+    background-color:rgb(231, 231, 231);
+    text-align: center;
+    position: relative;
+}
+
+.withus_title{
+    position: absolute;
+    font-size: 28px;
+    font-weight: 600;
+    font-family: "Outfit", sans-serif;
+    text-align: center;
+    margin-top: 125px;
+    color: black;
+    width: 100%;
+}
+
+.gallery{
+    position: absolute;
+    width: 100%;
+    height: 250px;
+    margin-top: 220px;
+}
+
+.adaptivSlayder {
+    position: relative;
+    width: 60%;
+    margin-left: 20%;
+    box-shadow: 0 4px 18px -4px rgba(0, 0, 0, 0.5);
+}
+
+.adaptivSlayder input[name="kadoves"] {
+    display: none;
+}
+
+.kadoves {
+    position: absolute;
+    left: 0;
+    bottom: -35px;
+    text-align: center;
+    width: 100%;
+}
+
+.kadoves label {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    cursor: pointer;
+    margin: 0 2px;
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.5);
+    border-radius: 55%;
+    border: 4px solid rgb(199, 199, 199);
+    background-color: rgb(199, 199, 199);
+}
+
+#slaid1:checked~.kadoves label[for="slaid1"] {
+    background-color: white;
+    border: 4px solid white;
+}
+
+#slaid2:checked~.kadoves label[for="slaid2"] {
+    background-color: white;
+    border: 4px solid white;
+}
+
+#slaid3:checked~.kadoves label[for="slaid3"] {
+    background-color: white;
+    border: 4px solid white;
+}
+
+.adaptivSlayderlasekun {
+    overflow: hidden;
+}
+
+.abusteku-deagulus {
+    display: flex;
+    width: 100%;
+    transition: all 0.6s;
+}
+
+.abusteku-deagulus img {
+    width: 100%;
+    flex-shrink:0;
+}
+
+#slaid1:checked~.adaptivSlayderlasekun .abusteku-deagulus {
+    transform: translate(0);
+}
+
+#slaid2:checked~.adaptivSlayderlasekun .abusteku-deagulus {
+    transform: translateX(-100%);
+}
+
+#slaid3:checked~.adaptivSlayderlasekun .abusteku-deagulus {
+    transform: translateX(-200%);
+}
+
+.footer{
+    height: 60px;
+    background-color: black;
+    margin-top: 0%;
+}
+
+.mail_footer{
+    position: relative;
+    margin-left: 24%;
+}
+
+.number_footer{
+    position: relative;
+    margin-left: 44%;
+}
+
+.grafic_footer{
+    position: relative;
+    margin-left: 62%;
+}
+
+.mail{
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    font-family: "Outfit", sans-serif;
+    display: inline-block;
+    margin-left: 30px;
+    margin-top: 15px;
+    position: absolute;
+}
+
+.number1{
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    font-family: "Outfit", sans-serif;
+    display: inline-block;
+    margin-left: 30px;
+    margin-top: 15px;
+    position: absolute;
+}
+
+.grafic{
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    font-family: "Outfit", sans-serif;
+    display: inline-block;
+    margin-right: 2%;
+    margin-left: 30px;
+    margin-top: 15px;
+    position: absolute;
+}
+
+.iconka1{
+    margin-top: 20px;
+    position: absolute;
+}
+
+.iconka2{
+    margin-top: 20px;
+    position: absolute;
+}
+
+.iconka3{
+    margin-top: 20px;
+    position: absolute;
+}
+
+.link_footer{
+    color: white;
+}
+
+a.link_footer:link {
+    color: white; 
+    text-decoration: none;
+}
+a.link_footer:visited {
+    color: white;
+    text-decoration: none;
+}
+a.link_footer:hover {
+    color: white; 
+    text-decoration: none;
+    font-size: 23px;
+}
+a.link_footer:active {
+    color: white; 
+    text-decoration: none;
+}
+
+/* ========== ВАШИ ИСХОДНЫЕ МЕДИА-ЗАПРОСЫ (ОСТАВЛЯЮТСЯ БЕЗ ИЗМЕНЕНИЙ) ========== */
+@media (max-width:2100px){
+    .card1{ width: 400px; height: 270px; }
+    .card2{ width: 400px; height: 270px; }
+    .card3{ width: 400px; height: 270px; }
+    .car_about{ left: 3%; width: 45%; height: 700px; top: 80px; }
+    .serv{ height: 520px; }
+    .usl{ margin-top: 120px; height: 380px; }
+    .gruzper{ width: 300px; height: 250px; margin-left: 18%; }
+    .permebel{ width: 300px; height: 250px; margin-left: 34.65%; }
+    .pereezd{ width: 300px; height: 250px; margin-left: 51.35%; }
+    .gruzch{ width: 300px; height: 250px; margin-left: 68%; }
+    .gruzper1{ width: 300px; height: 70px; margin-left: 18%; margin-top: 280px; }
+    .permebel1{ width: 300px; height: 70px; margin-left: 34.65%; margin-top: 280px; }
+    .pereezd1{ width: 300px; height: 70px; margin-left: 51.35%; margin-top: 280px; }
+    .gruzch1{ width: 300px; height: 70px; margin-left: 68%; margin-top: 280px; }
+    .gruzper_title{ font-size: 22px; margin-top: 20px; }
+}
+@media (max-width:1950px){
+    .us{ height: 900px; }
+    p.serv{ font-size: 28px; margin-top: 70px; }
+    .usl{ margin-top: 180px; }
+    p.about_text{ margin-left: 48%; margin-right: 12%; margin-top: 70px; font-size: 22px; }
+    .car_about{ left: 3%; width: 45%; height: 660px; top: 85px; }
+    .gallery{ width: 100%; height: 230px; margin-top: 220px; }
+    .adaptivSlayder { width: 50%; margin-left: 25%; }
+}
+@media (max-width:1900px){
+    .us{ height: 830px; }
+    p.serv{ margin-top: 120px; }
+    .usl{ margin-top: 230px; height: 350px; }
+    .gruzper{ width: 250px; height: 220px; margin-left: 20%; }
+    .permebel{ width: 250px; height: 220px; margin-left: 35.75%; }
+    .pereezd{ width: 250px; height: 220px; margin-left: 51.35%; }
+    .gruzch{ width: 250px; height: 220px; margin-left: 66.75%; }
+    .gruzper1{ width: 250px; height: 60px; margin-left: 20%; margin-top: 270px; }
+    .permebel1{ width: 250px; height: 60px; margin-left: 35.75%; margin-top: 270px; }
+    .pereezd1{ width: 250px; height: 60px; margin-left: 51.35%; margin-top: 270px; }
+    .gruzch1{ width: 250px; height: 60px; margin-left: 66.75%; margin-top: 270px; }
+    .gruzper_title{ font-size: 22px; margin-top: 20px; }
+}
+@media (max-width:1850px){
+    .card1{ width: 350px; height: 250px; }
+    .card2{ width: 350px; height: 250px; }
+    .card3{ width: 350px; height: 250px; }
+    .about_us{ width: 60%; height: 500px; margin-left: 25%; margin-top: 150px; }
+    p.about_title{ margin-left: 59%; margin-top: 80px; font-size: 28px; }
+    p.about_text{ margin-left: 43%; margin-right: 15%; margin-top: 40px; font-size: 22px; }
+    .car_about{ left: 3%; width: 40%; height: 550px; top: 85px; }
+    .us{ height: 750px; }
+}
+@media (max-width:1750px){
+    .about, .services, .rates{ font-size: 20px; }
+    .number{ font-size: 22px; margin-left: 72%; margin-top: 17px; }
+    a.menu_links:hover{ font-size: 21px; }
+    .card1{ width: 320px; height: 220px; bottom: 130px; left: 19%; font-size: 22px; }
+    .card2{ width: 320px; height: 220px; bottom: 130px; left: 41%; font-size: 22px; }
+    .card3{ width: 320px; height: 220px; bottom: 130px; left: 63%; font-size: 22px; }
+    p.cr{ margin-top: 40px; }
+    p.cr1{ margin-top: 35px; font-size: 62px; }
+    p.cr2{ margin-top: 5px; font-size: 62px; }
+    p.cr3{ margin-top: 50px; font-size: 62px; }
+    .title{ font-size: 26px; height: 40px; }
+    .us{ height: 600px; }
+    .about_us{ width: 47%; height: 450px; margin-left: 32%; margin-top: 130px; }
+    .car_about{ left: 9%; width: 40%; height: 500px; top: 100px; }
+    p.about_title{ margin-left: 62%; margin-top: 60px; font-size: 26px; }
+    p.about_text{ margin-left: 43%; margin-right: 10%; margin-top: 40px; font-size: 20px; }
+    .serv{ height: 550px; }
+    p.serv{ font-size: 26px; margin-top: 180px; }
+    .usl{ margin-top: 300px; height: 300px; }
+    .gruzper{ width: 220px; height: 180px; margin-left: 20%; }
+    .permebel{ width: 220px; height: 180px; margin-left: 35.75%; }
+    .pereezd{ width: 220px; height: 180px; margin-left: 51.35%; }
+    .gruzch{ width: 220px; height: 180px; margin-left: 66.75%; }
+    .gruzper1{ width: 220px; height: 50px; margin-left: 20%; margin-top: 220px; }
+    .permebel1{ width: 220px; height: 50px; margin-left: 35.75%; margin-top: 220px; }
+    .pereezd1{ width: 220px; height: 50px; margin-left: 51.35%; margin-top: 220px; }
+    .gruzch1{ width: 220px; height: 50px; margin-left: 66.75%; margin-top: 220px; }
+    .gruzper_title{ font-size: 20px; margin-top: 15px; }
+    #okno, #okno1, #okno2, #okno3{ width: 50%; height: 500px; }
+    .okno_title, .okno_title1, .okno_title2, .okno_title3{ font-size: 26px; margin-top: 40px; }
+    .okno_text, .okno_text1, .okno_text2, .okno_text3{ font-size: 20px; margin: 50px 20%; }
+    li{ font-size: 20px; margin-left: 20%; margin-right: 20%; }
+    .okno_btn{ width: 320px; height: 60px; margin-top: 75px; margin-left: 31%; }
+    .okno_btn:hover{ width: 350px; margin-left: 30%; }
+    .okno_btn_icon{ width: 40px; height: 40px; margin-top: 10px; margin-left: 250px; }
+    .okno_number{ font-size: 20px; }
+    a.close{ width: 40px; height: 40px; margin-left: 88%; margin-top: 30px; }
+    .tarif{ height: 1000px; }
+    .tarif_title{ font-size: 26px; margin-top: 125px; }
+    table{ width: 60%; height: 500px; margin-top: 250px; margin-left: 20%; }
+    td, td.wh{ font-size: 20px; }
+    .info{ font-size: 20px; margin-top: 850px; margin-left: 20%; margin-right: 20%; }
+    .withus{ height: 500px; }
+    .withus_title{ font-size: 26px; margin-top: 125px; }
+    .gallery{ height: 150px; margin-top: 220px; }
+    .adaptivSlayder{ width: 46%; margin-left: 27%; }
+    .footer{ height: 50px; }
+    .mail_footer{ margin-left: 22%; }
+    .number_footer{ margin-left: 44%; }
+    .grafic_footer{ margin-left: 62%; }
+    .mail, .number1, .grafic{ font-size: 20px; margin-left: 30px; margin-top: 15px; }
+    .iconka1, .iconka2, .iconka3{ margin-top: 18px; }
+    a.link_footer:hover{ font-size: 21px; }
+    .kadoves label{ width: 6px; height: 6px; }
+}
+@media (max-width:1600px){
+    .car_about{ left: 7%; width: 40%; height: 470px; top: 100px; }
+    p.about_title{ margin-left: 62%; margin-top: 50px; font-size: 26px; }
+    p.about_text{ margin-left: 40%; margin-right: 10%; margin-top: 40px; font-size: 20px; }
+}
+@media (max-width:1500px){
+    header{ height: 50px; }
+    .logo{ margin-left: 15%; width: 160px; height: 50px; }
+    .about, .services, .rates{ font-size: 18px; margin-top: 15px; }
+    .about{ margin-left: 38%; }
+    .services{ margin-left: 47%; }
+    .rates{ margin-left: 53%; }
+    .number{ font-size: 20px; margin-left: 72%; margin-top: 12px; }
+    a.menu_links:hover{ font-size: 19px; }
+    .highway{ height: 35vh; bottom: 25vh; }
+    .city{ height: 28vh; bottom: 60vh; }
+    .car{ width: 700px; bottom: 330px; }
+    .wheel img{ width: 75px; height: 75px; }
+    .back-wheel{ left: -167px; bottom: 310px; }
+    .front-wheel{ left: 235px; bottom: 313px; }
+    .advantages{ height: 25vh; }
+    .card1, .card2, .card3{ width: 300px; height: 200px; bottom: 80px; font-size: 20px; }
+    .card1{ left: 19%; }
+    .card2{ left: 41%; }
+    .card3{ left: 63%; }
+    p.cr{ margin-top: 30px; }
+    p.cr1{ margin-top: 35px; font-size: 55px; }
+    p.cr2{ margin-top: 5px; font-size: 55px; }
+    p.cr3{ margin-top: 45px; font-size: 55px; }
+    .title{ font-size: 24px; height: 30px; padding: 20px 0; }
+    .us{ height: 550px; }
+    .about_us{ width: 47%; height: 400px; margin-left: 32%; margin-top: 130px; }
+    /* Увеличиваем газель */
+    .car_about{ left: 8%; width: 42%; height: 480px; top: 90px; }
+    p.about_title{ margin-left: 55%; margin-top: 50px; font-size: 24px; }
+    p.about_text{ margin-left: 38%; margin-right: 12%; margin-top: 40px; font-size: 18px; }
+    .serv{ height: 550px; }
+    p.serv{ font-size: 24px; margin-top: 180px; }
+    .usl{ margin-top: 300px; height: 250px; }
+    .gruzper, .permebel, .pereezd, .gruzch{ width: 200px; height: 160px; }
+    .gruzper{ margin-left: 21%; }
+    .permebel{ margin-left: 36%; }
+    .pereezd{ margin-left: 51%; }
+    .gruzch{ margin-left: 66%; }
+    .gruzper1, .permebel1, .pereezd1, .gruzch1{ width: 200px; height: 50px; margin-top: 180px; }
+    .gruzper1{ margin-left: 21%; }
+    .permebel1{ margin-left: 36%; }
+    .pereezd1{ margin-left: 51%; }
+    .gruzch1{ margin-left: 66%; }
+    .gruzper_title{ font-size: 18px; margin-top: 15px; }
+    #okno, #okno1, #okno2, #okno3{ width: 50%; height: 450px; }
+    .okno_title, .okno_title1, .okno_title2, .okno_title3{ font-size: 24px; margin-top: 40px; }
+    .okno_text, .okno_text1, .okno_text2, .okno_text3{ font-size: 18px; }
+    li{ font-size: 18px; margin-left: 20%; margin-right: 20%; }
+    .okno_btn{ width: 300px; height: 50px; margin-top: 75px; margin-left: 31%; }
+    .okno_btn:hover{ width: 350px; margin-left: 30%; }
+    .okno_btn_icon{ width: 40px; height: 40px; margin-top: 5px; margin-left: 230px; }
+    .okno_number{ font-size: 18px; }
+    a.close{ width: 40px; height: 40px; margin-left: 87%; }
+    .tarif{ height: 900px; }
+    .tarif_title{ font-size: 24px; margin-top: 120px; }
+    table{ width: 56%; height: 450px; margin-top: 220px; margin-left: 22%; }
+    td, td.wh{ font-size: 18px; border: 4px solid rgb(225,225,225); }
+    .info{ font-size: 18px; margin-top: 750px; margin-left: 22%; margin-right: 22%; }
+    .withus{ height: 450px; }
+    .withus_title{ font-size: 24px; margin-top: 100px; }
+    .gallery{ height: 150px; margin-top: 200px; }
+    .adaptivSlayder{ width: 46%; margin-left: 27%; }
+    .mail, .number1, .grafic{ font-size: 18px; }
+    a.link_footer:hover{ font-size: 16px; }
+    .kadoves label{ width: 5px; height: 5px; }
+}
+@media (max-width:1450px){
+    .highway{ height: 35vh; bottom: 25vh; }
+    .city{ height: 30vh; bottom: 60vh; }
+    .car{ width: 650px; bottom: 300px; }
+    .wheel img{ width: 70px; height: 70px; }
+    .back-wheel{ left: -152px; bottom: 280px; }
+    .front-wheel{ left: 217px; bottom: 282px; }
+    .advantages{ height: 25vh; }
+    .card1, .card2, .card3{ width: 250px; height: 170px; bottom: 80px; font-size: 20px; }
+    .card1{ left: 19%; }
+    .card2{ left: 41%; }
+    .card3{ left: 63%; }
+    p.cr{ margin-top: 25px; }
+    p.cr1{ margin-top: 30px; font-size: 50px; }
+    p.cr2{ margin-top: 5px; font-size: 50px; }
+    p.cr3{ margin-top: 40px; font-size: 50px; }
+    /* Увеличиваем газель */
+    .car_about{ left: 8%; width: 44%; height: 460px; top: 90px; }
+}
+@media (max-width:1400px){
+    .logo{ margin-left: 10%; width: 160px; height: 50px; }
+    .about{ font-size: 16px; margin-left: 36%; }
+    .services{ font-size: 16px; margin-left: 47%; }
+    .rates{ font-size: 16px; margin-left: 55%; }
+    .number{ font-size: 18px; margin-left: 77%; }
+    a.menu_links:hover{ font-size: 17px; }
+    .car{ width: 550px; bottom: 255px; }
+    .wheel img{ width: 60px; height: 60px; }
+    .back-wheel{ left: -130px; bottom: 238px; }
+    .front-wheel{ left: 184px; bottom: 240px; }
+    .card1, .card2, .card3{ width: 250px; height: 150px; bottom: 80px; font-size: 18px; }
+    p.cr{ margin-top: 20px; }
+    p.cr1{ margin-top: 25px; font-size: 45px; }
+    p.cr2{ margin-top: 5px; font-size: 45px; }
+    p.cr3{ margin-top: 30px; font-size: 45px; }
+    .title{ font-size: 22px; height: 30px; }
+    .us{ height: 450px; }
+    .about_us{ width: 47%; height: 350px; margin-left: 32%; margin-top: 100px; }
+    /* Увеличиваем газель */
+    .car_about{ left: 9%; width: 45%; height: 440px; top: 80px; }
+    p.about_title{ margin-left: 55%; margin-top: 40px; font-size: 22px; }
+    p.about_text{ margin-left: 38%; margin-right: 12%; margin-top: 30px; font-size: 16px; }
+    .serv{ height: 500px; }
+    p.serv{ font-size: 22px; margin-top: 180px; }
+    .usl{ margin-top: 280px; height: 220px; }
+    .gruzper, .permebel, .pereezd, .gruzch{ width: 170px; height: 130px; }
+    .gruzper{ margin-left: 21.5%; }
+    .permebel{ margin-left: 36.15%; }
+    .pereezd{ margin-left: 50.85%; }
+    .gruzch{ margin-left: 65.5%; }
+    .gruzper1, .permebel1, .pereezd1, .gruzch1{ width: 170px; height: 50px; margin-top: 150px; }
+    .gruzper1{ margin-left: 21.5%; }
+    .permebel1{ margin-left: 36.15%; }
+    .pereezd1{ margin-left: 50.85%; }
+    .gruzch1{ margin-left: 65.5%; }
+    .gruzper_title{ font-size: 16px; margin-top: 15px; }
+    #okno, #okno1, #okno2, #okno3{ width: 40%; height: 350px; }
+    .okno_title, .okno_title1, .okno_title2, .okno_title3{ font-size: 22px; margin-top: 30px; }
+    .okno_text, .okno_text1, .okno_text2, .okno_text3{ font-size: 16px; margin: 30px 10%; }
+    li{ font-size: 16px; margin-left: 10%; margin-right: 10%; margin-top: 5px; }
+    .okno_btn{ width: 200px; height: 30px; margin-top: 50px; margin-left: 31%; padding-top: 5px; }
+    .okno_btn:hover{ width: 220px; margin-left: 30%; }
+    .okno_btn_icon{ width: 25px; height: 25px; margin-left: 155px; }
+    .okno_number{ font-size: 14px; margin-left: 1%; }
+    a.close{ width: 30px; height: 30px; margin-left: 85%; margin-top: 30px; }
+    .tarif{ height: 800px; }
+    .tarif_title{ font-size: 22px; margin-top: 100px; }
+    table{ width: 50%; height: 350px; margin-top: 180px; margin-left: 25%; }
+    td, td.wh{ font-size: 16px; }
+    .info{ font-size: 16px; margin-top: 620px; margin-left: 25%; margin-right: 25%; }
+    .withus{ height: 400px; }
+    .withus_title{ font-size: 22px; margin-top: 100px; }
+    .gallery{ height: 120px; margin-top: 180px; }
+    .adaptivSlayder{ width: 40%; margin-left: 30%; }
+    .mail, .number1, .grafic{ font-size: 16px; }
+    .iconka1, .iconka2, .iconka3{ margin-top: 17px; }
+    .kadoves label{ width: 4px; height: 4px; }
+}
+@media (max-width:1330px){
+    .car_about{ left: 9%; width: 46%; height: 420px; top: 80px; }
+}
+@media (max-width:1300px){
+    .about, .services, .rates{ font-size: 15px; }
+    .number{ font-size: 17px; }
+    a.menu_links:hover{ font-size: 16px; }
+    .car{ width: 500px; bottom: 232px; }
+    .wheel img{ width: 55px; height: 55px; }
+    .back-wheel{ left: -117px; bottom: 217px; }
+    .front-wheel{ left: 167px; bottom: 219px; }
+    .card1, .card2, .card3{ width: 200px; height: 120px; bottom: 80px; font-size: 16px; }
+    .card1{ left: 22%; }
+    .card2{ left: 41%; }
+    .card3{ left: 60%; }
+    p.cr{ margin-top: 15px; }
+    p.cr1{ margin-top: 18px; font-size: 35px; }
+    p.cr2{ margin-top: 5px; font-size: 35px; }
+    p.cr3{ margin-top: 25px; font-size: 35px; }
+    .title{ font-size: 20px; padding: 15px 0 20px; }
+    .us{ height: 400px; }
+    .about_us{ width: 47%; height: 300px; margin-left: 32%; margin-top: 100px; }
+    /* Увеличиваем газель */
+    .car_about{ left: 10%; width: 46%; height: 380px; top: 70px; }
+    p.about_title{ margin-left: 55%; margin-top: 35px; font-size: 20px; }
+    p.about_text{ margin-left: 39%; margin-right: 10%; margin-top: 30px; font-size: 14px; }
+    .serv{ height: 500px; }
+    p.serv{ font-size: 20px; margin-top: 190px; }
+    .usl{ margin-top: 260px; height: 220px; }
+    .gruzper, .permebel, .pereezd, .gruzch{ width: 170px; height: 130px; }
+    .gruzper1, .permebel1, .pereezd1, .gruzch1{ width: 170px; height: 50px; margin-top: 150px; }
+    .gruzper_title{ font-size: 16px; }
+    #okno, #okno1, #okno2, #okno3{ width: 40%; height: 300px; }
+    .okno_title, .okno_title1, .okno_title2, .okno_title3{ font-size: 20px; margin-top: 25px; }
+    .okno_text, .okno_text1, .okno_text2, .okno_text3{ font-size: 15px; margin: 30px 10%; }
+    li{ font-size: 15px; margin-left: 10%; margin-right: 10%; }
+    .okno_btn{ width: 180px; height: 30px; margin-top: 50px; margin-left: 32%; }
+    .okno_btn:hover{ width: 190px; margin-left: 30%; }
+    .okno_btn_icon{ width: 23px; height: 23px; margin-left: 140px; }
+    .okno_number{ font-size: 13px; }
+    a.close{ width: 25px; height: 25px; margin-left: 85%; margin-top: 25px; }
+    .tarif{ height: 700px; margin-top: 80px; }
+    .tarif_title{ font-size: 20px; margin-top: 110px; }
+    table{ width: 50%; height: 300px; margin-top: 180px; margin-left: 25%; }
+    td, td.wh{ font-size: 15px; }
+    .info{ font-size: 13px; margin-top: 530px; margin-left: 25%; margin-right: 25%; }
+    .withus{ height: 450px; }
+    .withus_title{ font-size: 20px; margin-top: 120px; }
+    .gallery{ height: 120px; margin-top: 200px; }
+    .adaptivSlayder{ width: 40%; margin-left: 30%; }
+    .mail, .number1, .grafic{ font-size: 15px; }
+    .iconka1, .iconka2, .iconka3{ margin-top: 16px; }
+    a.link_footer:hover{ font-size: 16px; }
+    .kadoves label{ width: 3px; height: 3px; }
+}
+@media (max-width:1250px){
+    .world{ height: 600px; }
+    .highway{ height: 240px; bottom: 150px; }
+    .city{ height: 170px; bottom: 380px; }
+    .car{ width: 450px; bottom: 240px; }
+    .wheel img{ width: 50px; height: 50px; }
+    .back-wheel{ left: -107px; bottom: 227px; }
+    .front-wheel{ left: 151px; bottom: 230px; }
+    .advantages{ height: 150px; }
+    /* Увеличиваем газель */
+    .car_about{ left: 10%; width: 45%; height: 360px; top: 70px; }
+    p.about_text{ margin-left: 38%; margin-right: 10%; margin-top: 20px; font-size: 14px; }
+    .usl{ margin-top: 260px; height: 220px; }
+    .gruzper, .permebel, .pereezd, .gruzch{ width: 150px; height: 130px; }
+    .gruzper{ margin-left: 21.5%; }
+    .permebel{ margin-left: 36.15%; }
+    .pereezd{ margin-left: 50.85%; }
+    .gruzch{ margin-left: 65.5%; }
+    .gruzper1, .permebel1, .pereezd1, .gruzch1{ width: 150px; height: 40px; margin-top: 150px; }
+    .gruzper1{ margin-left: 21.5%; }
+    .permebel1{ margin-left: 36.15%; }
+    .pereezd1{ margin-left: 50.85%; }
+    .gruzch1{ margin-left: 65.5%; }
+    .gruzper_title{ font-size: 15px; margin-top: 10px; }
+}
+@media (max-width:1150px){
+    .car_about{ left: 12%; width: 36%; height: 300px; top: 80px; }
+    p.about_text{ margin-left: 38%; margin-right: 10%; margin-top: 20px; font-size: 14px; }
+}
+
